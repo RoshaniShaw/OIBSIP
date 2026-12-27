@@ -81,8 +81,8 @@ section {
     gap: 32px;
 }
 
-
 /* Navigation Links */
+
 .navbar nav a {
     color: #c7d0da;
     font-size: 13px;
@@ -93,22 +93,19 @@ section {
 }
 
 /* Hover Effect */
+
 .navbar nav a:hover {
     color: var(--gold);
     background: rgba(201, 166, 107, 0.12);
 }
 
-/* Active Section Highlight */
-body:has(#home:target) .navbar nav a[href="#home"],
-body:has(#about:target) .navbar nav a[href="#about"],
-body:has(#journey:target) .navbar nav a[href="#journey"],
-body:has(#legacy:target) .navbar nav a[href="#legacy"],
-body:not(:has(main section:target)) .navbar nav a[href="#home"] {
+/* Active Section Highlight - Updated */
+
+.navbar nav a.active {
     color: var(--gold);
     background: rgba(201, 166, 107, 0.16);
     box-shadow: inset 0 -2px 0 var(--gold);
 }
-
 
 .nav-button {
     border: 1px solid var(--gold);
