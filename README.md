@@ -1,6 +1,15 @@
 
 # Oasis Infobyte Internship
 
+Track: Web Development & Design
+Level: Level 2 – Intermediate
+
+🌐 Live Portfolio
+
+Click here to view the live OIBSIP Portfolio
+
+Explore all four completed Level 2 projects through the live portfolio.
+
 ## Web Development & Design – Level 2
 
 This repository contains the projects developed as part of the Oasis Infobyte Internship Programme under the Web Development & Design domain.
