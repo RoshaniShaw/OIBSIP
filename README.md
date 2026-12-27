@@ -6,7 +6,7 @@ Level: Level 2 – Intermediate
 
 🌐 Live Portfolio
 
-[🌐 Click here to view the Live OIBSIP Portfolio](https://roshanishaw.github.io/OIBSIP/)
+[Click here to view the Live OIBSIP Portfolio](https://roshanishaw.github.io/OIBSIP/)
 
 Explore all four completed Level 2 projects through the live portfolio.
 
