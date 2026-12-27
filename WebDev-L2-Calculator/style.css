@@ -1,0 +1,125 @@
+
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page Background */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+/* Calculator Container */
+.calculator {
+    width: 340px;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Calculator Heading */
+.calculator h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #243b55;
+}
+
+/* Display Screen */
+#display {
+    width: 100%;
+    height: 65px;
+
+    margin-bottom: 20px;
+    padding: 10px;
+
+    font-size: 28px;
+    text-align: right;
+
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    background-color: #f5f5f5;
+}
+
+/* Button Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* General Button Styling */
+button {
+    height: 55px;
+    border: none;
+    border-radius: 10px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    background-color: #e8edf3;
+    color: #243b55;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Button Hover Effect */
+button:hover {
+    background-color: #cbd5e1;
+    transform: scale(1.04);
+}
+
+/* Operator Buttons */
+.operator {
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+
+/* Clear Button */
+.clear {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+/* Delete Button */
+.delete {
+    background-color: #ffedd5;
+    color: #ea580c;
+}
+
+/* Equals Button */
+.equals {
+    background-color: #2563eb;
+    color: white;
+
+    grid-row: span 2;
+    height: auto;
+}
+
+/* Zero Button */
+.zero {
+    grid-column: span 2;
+}
+
+/* Responsive Design */
+@media (max-width: 400px) {
+    .calculator {
+        width: 90%;
+        padding: 18px;
+    }
+
+    button {
+        height: 50px;
+    }
+}

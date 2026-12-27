@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | To-Do App</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">✓</span>
+                <h1>TaskFlow</h1>
+            </div>
+
+            <p class="header-subtitle">Organise your day, one task at a time.</p>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <div>
+                    <p class="welcome-label">YOUR WORKSPACE</p>
+                    <h2>Stay focused. Get things done.</h2>
+                    <p class="welcome-text">
+                        Plan your tasks and make every day productive.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Task Input -->
+            <section class="task-input-section">
+                <h3>Add a New Task</h3>
+
+                <div class="input-container">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What needs to be done?"
+                        maxlength="150"
+                    >
+
+                    <button id="addTaskBtn" type="button">
+                        + Add Task
+                    </button>
+                </div>
+
+                <p id="inputError" class="input-error"></p>
+            </section>
+
+            <!-- Task Statistics -->
+            <section class="stats-section">
+
+                <div class="stat-card pending-stat">
+                    <div class="stat-icon">◷</div>
+                    <div>
+                        <p>Pending Tasks</p>
+                        <h3 id="pendingCount">0</h3>
+                    </div>
+                </div>
+
+                <div class="stat-card completed-stat">
+                    <div class="stat-icon">✓</div>
+                    <div>
+                        <p>Completed Tasks</p>
+                        <h3 id="completedCount">0</h3>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Task Lists -->
+            <section class="tasks-section">
+
+                <!-- Pending Tasks -->
+                <div class="task-column">
+                    <div class="section-heading">
+                        <h3>Pending Tasks</h3>
+                        <span id="pendingBadge">0</span>
+                    </div>
+
+                    <div id="pendingTasks" class="task-list">
+                        <p class="empty-message">
+                            No pending tasks. Add one to get started!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Completed Tasks -->
+                <div class="task-column">
+                    <div class="section-heading">
+                        <h3>Completed Tasks</h3>
+                        <span id="completedBadge">0</span>
+                    </div>
+
+                    <div id="completedTasks" class="task-list">
+                        <p class="empty-message">
+                            Your completed tasks will appear here.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Small steps every day lead to big achievements.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
