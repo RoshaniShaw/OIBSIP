@@ -208,3 +208,44 @@ footer {
         padding: 0 5%;
     }
 }
+.profile-info {
+    text-align: left;
+    max-width: 590px;
+    margin: 30px auto 0;
+    padding-left: 25px;
+}
+
+.profile-info h2 {
+    color: #7662e8;
+    font-size: 34px;
+    font-weight: 800;
+    margin: 0 0 12px;
+}
+
+.domain-details {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    color: #29283c;
+    font-size: 18px;
+}
+
+.domain-details strong {
+    letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+    .profile-info {
+        padding-left: 12px;
+    }
+
+    .profile-info h2 {
+        font-size: 27px;
+    }
+
+    .domain-details {
+        font-size: 15px;
+    }
+}
