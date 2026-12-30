@@ -249,3 +249,56 @@ footer {
         font-size: 15px;
     }
 }
+/* Personal Information Styling */
+.hero .profile-info {
+    text-align: left;
+    width: 100%;
+    max-width: 590px;
+    margin: 30px auto 0;
+    padding-left: 25px;
+}
+
+.hero .profile-info h2 {
+    color: #7167e9 !important;
+    font-family: 'Outfit', sans-serif;
+    font-size: 36px;
+    font-weight: 800;
+    text-align: left;
+    margin: 0 0 12px;
+}
+
+.hero .profile-info .domain-details {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    color: #24243b;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 18px;
+    text-align: left;
+}
+
+.hero .profile-info .domain-details strong {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero .profile-info .domain-details span {
+    font-weight: 500;
+}
+
+@media (max-width: 600px) {
+    .hero .profile-info {
+        padding-left: 12px;
+    }
+
+    .hero .profile-info h2 {
+        font-size: 29px;
+    }
+
+    .hero .profile-info .domain-details {
+        font-size: 15px;
+    }
+}
