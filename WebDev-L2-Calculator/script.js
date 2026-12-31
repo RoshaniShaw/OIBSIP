@@ -41,10 +41,12 @@ buttons.forEach(button => {
         }
 
         // Convert display symbols into JavaScript operators
-        let input = value;
+// Convert display symbols into JavaScript operators
+let input = value;
 
-        if (value === "×") input = "*";
-        if (value === "÷") input = "/";
+if (value === "×") input = "*";
+if (value === "÷") input = "/";
+if (value === "−" || value === "–") input = "-";
 
         // Prevent two decimal points in one number
         if (input === ".") {
