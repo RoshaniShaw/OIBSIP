@@ -44,10 +44,12 @@ buttons.forEach(button => {
 // Convert display symbols into JavaScript operators
 let input = value;
 
+// Convert calculator symbols into JavaScript operators
 if (value === "×") input = "*";
 if (value === "÷") input = "/";
-if (value === "−" || value === "–") input = "-";
-
+if (value === "\u2212" || value === "\u2013" || value === "-") {
+    input = String.fromCharCode(45);
+}
         // Prevent two decimal points in one number
         if (input === ".") {
             const currentNumber = expression.split(/[+\-*/]/).pop();
